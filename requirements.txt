@@ -1,1 +1,8 @@
 streamlit
+requests
+google-generativeai
+langchain
+langchain-google-genai
+langchain-community
+langchainhub
+duckduckgo-search
